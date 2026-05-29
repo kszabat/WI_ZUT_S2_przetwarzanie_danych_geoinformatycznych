@@ -2,7 +2,7 @@ SELECT
 p.osm_id,
 p.name,
 ST_Buffer(p.geom, 500) AS geom,
-ST_Centroid(ST_Buffer(p.geom, 500)) AS centroid,
+ST_AsText(ST_Centroid(ST_Buffer(p.geom, 500))) AS centroid,
 ROUND(SUM(ST_Area(b.geom) * b.liczbakond), 2) AS powierzchnia_mieszkalna_m2
 FROM planet_osm_point p
 JOIN OT_BUBD_A b
