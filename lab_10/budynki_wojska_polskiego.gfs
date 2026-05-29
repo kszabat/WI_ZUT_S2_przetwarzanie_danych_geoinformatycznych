@@ -1,0 +1,22 @@
+<GMLFeatureClassList>
+  <GMLFeatureClass>
+    <Name>budynek</Name>
+    <ElementPath>budynek</ElementPath>
+    <!--MULTIPOLYGON-->
+    <GeometryType>6</GeometryType>
+    <SRSName>EPSG:2180</SRSName>
+    <DatasetSpecificInfo>
+      <FeatureCount>814</FeatureCount>
+      <ExtentXMin>200601.46000</ExtentXMin>
+      <ExtentXMax>204323.52000</ExtentXMax>
+      <ExtentYMin>627048.31000</ExtentYMin>
+      <ExtentYMax>632460.41000</ExtentYMax>
+    </DatasetSpecificInfo>
+    <PropertyDefn>
+      <Name>kod</Name>
+      <ElementPath>kod</ElementPath>
+      <Type>String</Type>
+      <Width>6</Width>
+    </PropertyDefn>
+  </GMLFeatureClass>
+</GMLFeatureClassList>

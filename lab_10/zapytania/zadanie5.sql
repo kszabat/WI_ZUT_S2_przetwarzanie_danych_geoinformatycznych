@@ -1,17 +1,13 @@
 SELECT '<?xml version="1.0" encoding="utf-8"?>
-<gml:FeatureCollection xmlns:gml="http://www.opengis.net/gml">' AS gml_output
-
+<gml:FeatureCollection xmlns:gml="http://www.opengis.net/gml">' AS output
 UNION ALL
-
 SELECT 
-    '<gml:featureMember><ogr:budynek>' ||
-    asgml(b.geom) ||
-    '<ogr:kod>' || b.x_kod || '</ogr:kod>' ||
-    '</ogr:budynek></gml:featureMember>'
+'<gml:featureMember><ogr:budynek>' ||
+asgml(b.geom) ||
+'<ogr:kod>' || b.x_kod || '</ogr:kod>' ||
+'</ogr:budynek></gml:featureMember>'
 FROM OT_BUBD_A b, OT_SKJZ_L u
 WHERE u.ot_ulica_nazwa2 = 'Wojska Polskiego'
-  AND ST_Intersects(b.geom, ST_Buffer(u.geom, 50))
-
+AND ST_Intersects(b.geom, ST_Buffer(u.geom, 50))
 UNION ALL
-
 SELECT '</gml:FeatureCollection>';
